@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FitTracker - Gestiona tus entrenamientos de forma eficiente">
+    <title>Dashboard - FitTracker</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img width="40" src="assets/image.png" alt="logo">
+                    <span class="logo-text">FitTracker</span>
+                </div>
+                <nav class="main-nav">
+                    <a href="index.html" class="nav-link active">Dashboard</a>
+                    <a href="templates/workouts.html" class="nav-link">Workouts</a>
+                    <a href="templates/schedule.html" class="nav-link">Schedule</a>
+                    <a href="templates/reports.html" class="nav-link">Reports</a>
+                </nav>
+                <div class="user-actions">
+                    <button class="btn-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9" />
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+                        </svg>
+                    </button>
+                    <div class="user-avatar">JD</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <section class="welcome-section">
+                <h1>Welcome back, John!</h1>
+                <p class="subtitle">Track your fitness journey and stay motivated</p>
+            </section>
+
+            <section class="stats-section">
+                <div class="stat-card">
+                    <div class="stat-icon blue">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M3 13h2l2-7 4 14 4-14 2 7h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="stat-content">
+                        <p class="stat-label">Total Workouts</p>
+                        <p class="stat-value">47</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon green">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <rect x="3" y="4" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M8 2v4M16 2v4M3 10h18" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="stat-content">
+                        <p class="stat-label">This Week</p>
+                        <p class="stat-value">3</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon yellow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M7 4h10M9 4v2a5 5 0 0 0 6 0V4M6 6H4v3a4 4 0 0 0 4 4h0M18 6h2v3a4 4 0 0 1-4 4h0M9 17h6v3H9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="stat-content">
+                        <p class="stat-label">Personal Records</p>
+                        <p class="stat-value">12</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon red">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2c1 3 4 4 4 8a5 5 0 1 1-10 0c0-2 1-4 3-6-.2 4 3 5 3 5s1-2 0-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="stat-content">
+                        <p class="stat-label">Current Streak</p>
+                        <p class="stat-value">7 days</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="action-cards">
+                <div class="action-card primary">
+                    <div class="header-card">
+                        <div class="action-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="action-content">
+                            <h3>Create Workout</h3>
+                            <p>Design your next training session</p>
+                        </div>
+                    </div>
+                    <button class="btn-arrow">
+                        Get Started →
+                    </button>
+                </div>
+
+                <div class="action-card">
+                    <div class="header-card">
+                        <div class="action-icon-simple">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="action-content">
+                            <h3>My Workouts</h3>
+                            <p>Manage your workout plans</p>
+                        </div>
+                    </div>
+                    <button class="btn-arrow-simple">
+                        View All →
+                    </button>
+                </div>
+
+                <div class="action-card">
+                    <div class="header-card">
+                        <div class="action-icon-simple">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <rect x="3" y="4" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="action-content">
+                            <h3>Schedule</h3>
+                            <p>Plan your upcoming sessions</p>
+                        </div>
+                    </div>
+                    <button class="btn-arrow-simple">
+                        Schedule Now →
+                    </button>
+                </div>
+            </section>
+
+            <section class="two-column-section">
+                <div class="activity-panel">
+                    <h2>Recent Activity</h2>
+                    
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-icon success">✓</div>
+                            <div class="activity-info">
+                                <p class="activity-title">Completed Full Body Workout</p>
+                                <p class="activity-time">2 hours ago</p>
+                            </div>
+                        </div>
+
+                        <div class="activity-item">
+                            <div class="activity-icon add">+</div>
+                            <div class="activity-info">
+                                <p class="activity-title">Created Leg Day Routine</p>
+                                <p class="activity-time">Yesterday</p>
+                            </div>
+                        </div>
+
+                        <div class="activity-item">
+                            <div class="activity-icon record">🏆</div>
+                            <div class="activity-info">
+                                <p class="activity-title">New PR: Bench Press 85kg</p>
+                                <p class="activity-time">3 days ago</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="upcoming-panel">
+                    <h2>Upcoming Workouts</h2>
+                    
+                    <div class="upcoming-list">
+                        <div class="upcoming-item">
+                            <div class="upcoming-info">
+                                <p class="upcoming-title">Upper Body Strength</p>
+                                <p class="upcoming-time">Today, 6:00 PM</p>
+                            </div>
+                            <span class="upcoming-badge today">Today</span>
+                        </div>
+
+                        <div class="upcoming-item">
+                            <div class="upcoming-info">
+                                <p class="upcoming-title">Cardio Session</p>
+                                <p class="upcoming-time">Tomorrow, 7:00 AM</p>
+                            </div>
+                            <span class="upcoming-badge tomorrow">Tomorrow</span>
+                        </div>
+
+                        <div class="upcoming-item">
+                            <div class="upcoming-info">
+                                <p class="upcoming-title">Leg Day</p>
+                                <p class="upcoming-time">Friday, 5:30 PM</p>
+                            </div>
+                            <span class="upcoming-badge friday">Friday</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
